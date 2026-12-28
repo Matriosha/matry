@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Matry</string>
+	<key>CFBundleExecutable</key>
+	<string>Matry</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>ai.freefall.app</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Matry</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.3.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>Matry looks at your screen so it can see what you ask about and check its own work. Meeting Notes uses this permission for system audio from all apps.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Matry uses your microphone for voice commands, Live Call and, when selected, local Meeting Notes.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Matry uses on-device speech recognition for Meeting Notes and as a fallback for voice commands.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Matry uses Apple Events to control apps and read/draft Mail when you ask it to.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Matry reads your upcoming events, alerts you before meetings, and creates calendar events when you ask.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Matry reads your upcoming events, alerts you before meetings, and creates calendar events when you ask.</string>
+	<key>NSAccessibilityUsageDescription</key>
+	<string>Matry uses Accessibility to press buttons and type in apps for you, and to stop the moment you touch the mouse or keyboard.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>MIT License</string>
+</dict>
+</plist>
