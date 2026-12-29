@@ -1,6 +1,6 @@
 # Matry for macOS
 
-[Download source ZIP](https://github.com/Matriosha/matry/archive/refs/heads/main.zip) · [Build instructions](#install-from-source) · [Privacy](https://matryosha.in/privacy)
+[Official Website](https://matryosha.in/) · [Download source ZIP](https://github.com/Matriosha/matry/archive/refs/heads/main.zip) · [Build instructions](#install-from-source) · [Privacy](https://matryosha.in/privacy/)
 
 This repository is a read-only snapshot. You can build Matry on your own Mac and change your copy under the [MIT license](LICENSE). The ZIP contains source code. There is no signed Mac installer in this release.
 
@@ -146,3 +146,5 @@ Local Python Engine
 ## License
 
 Released under the [MIT License](LICENSE).
+
+Official website: [matryosha.in](https://matryosha.in/) · [Privacy Policy](https://matryosha.in/privacy/) · [Terms of Service](https://matryosha.in/terms/)
